@@ -1,0 +1,361 @@
+software<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NWUS Family - The End of a Chapter, The Beginning of a Legacy</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #050508;
+            color: #f4f4f5;
+            scroll-behavior: smooth;
+        }
+
+        .serif-heading {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* Gold gradient styling tailored from the luxury flyer */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5), inset 0 1px 2px rgba(245, 158, 11, 0.1);
+        }
+
+        .gold-border-glow:hover {
+            border-color: rgba(245, 158, 11, 0.6);
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.15);
+        }
+
+        /* Glass container styles */
+        .glass-panel {
+            background: rgba(15, 15, 25, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Image box customization */
+        .photo-frame {
+            background: linear-gradient(145deg, #0f0f18, #181825);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .photo-frame:hover {
+            transform: translateY(-4px);
+            border-color: rgba(245, 158, 11, 0.4);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- GLOBAL TOP NAVIGATION -->
+    <nav class="w-full py-4 px-6 border-b border-zinc-900 sticky top-0 bg-[#050508]/90 backdrop-blur-md z-50 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <img src="nwus logo.jpg" alt="NWUS Logo" class="h-10 w-10 object-contain rounded-full border border-amber-500/20">
+            <span class="serif-heading tracking-widest text-xs font-bold text-white hidden sm:inline">NWUS SOKOTO</span>
+        </div>
+        <div class="flex items-center gap-6 font-mono text-[11px] tracking-wider uppercase text-zinc-400">
+            <a href="#about-chapter" class="hover:text-amber-400 transition-colors">Our Story</a>
+            <a href="#memories-grid" class="hover:text-amber-400 transition-colors">Gallery</a>
+            <a href="#bios" class="hover:text-amber-400 transition-colors">Biographies</a>
+        </div>
+    </nav>
+
+    <!-- PREMIUM HERO BANNER (Featuring nwus logo.jpg & Family Banner layout) -->
+    <header class="relative min-h-[90vh] flex flex-col justify-center items-center text-center px-4 py-16 bg-gradient-to-b from-zinc-950 via-[#0a0a12] to-[#050508] overflow-hidden">
+        
+        <!-- Decorative subtle grid background lines -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f1f2e_1px,transparent_1px),linear-gradient(to_bottom,#1f1f2e_1px,transparent_1px)] bg-[size:5rem_5rem] opacity-10"></div>
+        
+        <!-- Main Content -->
+        <div class="relative z-10 space-y-6 max-w-5xl mx-auto">
+            
+            <!-- School Crest Placement -->
+            <div class="flex justify-center mb-4">
+                <div class="p-2 rounded-full bg-amber-500/5 border border-amber-500/30 shadow-[0_0_30px_rgba(245,158,11,0.1)]">
+                    <img src="nwus logo.jpg" alt="Northwest University Sokoto Logo" class="w-24 h-24 object-contain">
+                </div>
+            </div>
+
+            <!-- Header Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-900/80 border border-zinc-800 text-[10px] uppercase tracking-[0.25em] font-mono text-amber-400">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                Once NWUS Family, Always NWUS Family ❤️
+            </div>
+
+            <!-- Big Core Title -->
+            <h1 class="serif-heading text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-white">
+                NWUS <span class="gold-gradient-text block mt-2 sm:inline">FAMILY</span>
+            </h1>
+
+            <p class="serif-heading tracking-widest text-sm sm:text-lg text-zinc-300 font-medium max-w-2xl mx-auto italic border-y border-zinc-900 py-3">
+                "The End of a Chapter, The Beginning of a Legacy"
+            </p>
+
+            <p class="text-zinc-400 font-light text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
+                As we approach the end of our journey at <span class="text-white font-semibold">Northwest University Sokoto (NWUS)</span>, we pause to reflect on the deep memories, foundational friendships, challenges, and collective achievements that shaped our characters.
+            </p>
+
+            <!-- Anchor Action Button -->
+            <div class="pt-8">
+                <a href="#main-family-showcase" class="inline-block text-[11px] font-mono tracking-widest uppercase font-bold text-black bg-gradient-to-r from-amber-500 to-yellow-400 px-8 py-4 rounded-full hover:shadow-[0_0_30px_rgba(245,158,11,0.3)] hover:scale-[1.02] transition-all duration-300">
+                    Enter The Experience Portfolio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- BRAND NEW: MAIN FAMILY PIC HIGH-ATTRACTION SHOWCASE -->
+    <section id="main-family-showcase" class="max-w-6xl mx-auto px-6 py-12">
+        <div class="gold-border-glow p-3 rounded-2xl bg-zinc-950 overflow-hidden group">
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] md:aspect-[16/9] flex items-center justify-center bg-zinc-900">
+                
+                <!-- The Primary Poster / Family Picture Reference -->
+                <img src="ChatGPT Image Jun 18, 2026, 02_41_56 PM.png" alt="NWUS Family Graduation Portrait" class="w-full h-full object-cover opacity-90 group-hover:scale-[1.01] transition-transform duration-700">
+                
+                <!-- Graphic overlay badge styling inside frame -->
+                <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 bg-gradient-to-t from-black via-black/80 to-transparent flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div class="space-y-1">
+                        <span class="text-xs font-mono tracking-widest text-amber-400 uppercase">Primary Archival Record</span>
+                        <h3 class="serif-heading text-xl md:text-2xl font-bold text-white">Class of 2026: From Strangers to Family</h3>
+                    </div>
+                    <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400 bg-zinc-950/80 px-3 py-1.5 rounded border border-zinc-800">
+                        📍 Main Campus Gate Landmark
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MOTTO INTERSTITIAL BLOCK -->
+    <section class="max-w-4xl mx-auto text-center py-20 px-6">
+        <div class="relative py-12 px-8 rounded-3xl border border-zinc-900 bg-zinc-950/40">
+            <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-zinc-950 px-6 text-[10px] font-mono text-zinc-500 uppercase tracking-[0.3em]">Official Class Motto</span>
+            <p class="serif-heading text-2xl md:text-4xl text-amber-200 font-medium italic leading-snug">
+                “Today we graduate from campus, but we never graduate from friendship.”
+            </p>
+            <div class="mt-6 flex justify-center items-center gap-2 text-xs font-mono text-zinc-500 uppercase tracking-widest">
+                <span>Knowledge</span> • <span>Character</span> • <span>Service</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPANDED MEMORIES CHAPTERS -->
+    <section id="about-chapter" class="max-w-7xl mx-auto px-6 py-12 space-y-20">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+            <div class="lg:sticky lg:top-24 space-y-4">
+                <span class="text-xs font-mono uppercase tracking-widest text-amber-500">The Journey Map</span>
+                <h2 class="serif-heading text-3xl md:text-4xl font-bold text-white">How We Navigated NWUS Walls</h2>
+                <p class="text-zinc-400 text-sm leading-relaxed font-light">
+                    What started as a gathering of individuals arriving from different paths across the country quickly solidified into a proud, unbreakable household unit. 
+                </p>
+            </div>
+
+            <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="glass-panel p-6 rounded-2xl space-y-3">
+                    <div class="text-xl text-amber-400 font-bold">🏢 Campus Habitation</div>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Living inside campus quarters brought its unique rhythm. Shared lockers, late midnight cooking collaborations when resources were thin, the sudden frantic rush when morning power went off, and long outdoor corridors where jokes, music, and deep personal life ambitions were constantly shared.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-panel p-6 rounded-2xl space-y-3">
+                    <div class="text-xl text-amber-400 font-bold">📚 Academic Battles</div>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        The lecture theaters saw our stress and our breakthroughs. From group assignments that tested our nerves to grueling exam weeks where coffee, shared summary printouts, and personal tutoring circles carried the family forward. We fought for every single grade together.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-panel p-6 rounded-2xl space-y-3">
+                    <div class="text-xl text-amber-400 font-bold">🎉 Shared Celebrations</div>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Spontaneous birthday water drenchings down the hostel lanes, department dinners where everyone looked pristine, weekend hangouts under campus trees, and the pure ecstasy of shouting our lungs out after dropping our very last examination scripts.
+                    </p>
+                </div>
+                <!-- Card 4 -->
+                <div class="glass-panel p-6 rounded-2xl space-y-3">
+                    <div class="text-xl text-amber-400 font-bold">⚡ Confronting Barriers</div>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Financial dry-spells, hardware failures during system defenses, and long days of creative blocks. There were seasons of heavy fatigue, but someone within the family always stepped up with encouragement, financial assistance, or technical advice to ensure no member slipped back.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMAGE GALLERY FRAME PLACEHOLDERS (10 GRID TARGETS) -->
+    <section id="memories-grid" class="bg-zinc-950 border-y border-zinc-900 py-24 px-6">
+        <div class="max-w-7xl mx-auto space-y-12">
+            
+            <div class="text-center max-w-xl mx-auto space-y-2">
+                <span class="text-xs font-mono uppercase tracking-widest text-amber-500">Visual Timeline Archive</span>
+                <h2 class="serif-heading text-3xl font-bold text-white">Ten Unforgettable Snapshots</h2>
+                <p class="text-zinc-500 text-xs">A scannable directory for our digital prints. Replace these dashed placeholder blocks with your real campus snapshots.</p>
+            </div>
+
+            <!-- 10 Gallery Frames -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                
+                <!-- Box 1 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"> <img src="ameena matric.jpeg" style="height: 180px;"  width="2000px" srcset=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">AMINA JAFAR AMBARURA</p>
+                </div>
+                <!-- Box 2 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="salim matri.jpeg" style="height: 180px; width: 2000px;" alt="" srcset=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">SALIM ABDUBAKAR</p>
+                </div>
+                <!-- Box 3 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="kd matri.jpeg" style="height: 180px; width: 200px;" alt="" srcset=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">FATEEMA ABDULAHI AHMAD</p>
+                </div>
+                <!-- Box 4 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="ammins mat.jpeg" style="height: 180px; width: 2000px;" alt="" srcset=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">ABDULRAHMAN MUHAMMAD KABEER</p>
+                </div>
+                <!-- Box 5 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="rukkie.jpeg" style="height: 180px; width: 2000px;" alt=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">RUKKAYA BELLO GUMBI</p>
+                </div>
+                <!-- Box 6 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="tafida mat.jpeg" style="height: 180px;" width="2000px" alt=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">MUHAMMAD IBRAHIM TAFEEDA</p>
+                </div>
+                <!-- Box 7 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="tyty matric.jpeg" style="height: 180px; width: 2000px;" alt=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">FATEEMA BELLO GUMBI</p>
+                </div>
+                <!-- Box 8 -->
+                <div class="photo-frame h-52 rounded-xl flex flex-col justify-center items-center p-4 text-center cursor-pointer">
+                    <span class="text-xl mb-2"><img src="a lawal mat.jpeg" style="height: 180px; width: 2000px;" alt=""></span>
+                    <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest"></span>
+                    <p class="text-[9px] text-zinc-600 mt-1">ABDULRAHMAN ABDULLAHI LAWAL</p>
+                </div>
+                            
+            </div>
+        </div>
+    </section>
+
+    <!-- BIOGRAPHY & PERSONAL EXPERIENCE BLOCKS -->
+    <section id="bios" class="max-w-7xl mx-auto px-6 py-24 space-y-16">
+        
+        <div class="text-center space-y-2 max-w-md mx-auto">
+            <span class="text-xs font-mono uppercase text-amber-500">Yearbook Logs</span>
+            <h2 class="serif-heading text-3xl font-bold text-white">Biographies & Individual Paths</h2>
+            <p class="text-zinc-400 text-xs font-light">Documenting our individual footprints, character growth patterns, and inside memories across departments.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Bio Profile Card 1 -->
+            <div class="gold-border-glow p-8 rounded-2xl bg-gradient-to-br from-zinc-950 via-[#0d0d14] to-zinc-950 flex flex-col sm:flex-row gap-6 items-start">
+                <div class="w-20 h-20 rounded-xl bg-zinc-900 border border-zinc-800 flex-shrink-0 flex items-center justify-center text-3xl font-serif text-zinc-500 shadow-inner">
+                    <img src="a lawal mat.jpeg" width="80px" height="50px" style="border-radius: 10px; width: 90px;"  alt="">
+                </div>
+                <div class="space-y-4 w-full">
+                    <div>
+                        <h4 class="serif-heading text-lg font-bold text-white tracking-wide">ABDULRAHMAN ABDULLAHI LAWAL</h4>
+                        <p class="text-[11px] font-mono text-amber-400 uppercase tracking-widest mt-0.5">Faculty / Department of software enginerring</p>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <span class="font-mono text-zinc-500 uppercase block tracking-wider">Biography:</span>
+                        <p class="text-zinc-400 leading-relaxed font-light">
+                            Known as the ultimate catalyst for group study sessions. Excelled at translating dense structural lecture models into simple conversational formats over hostel meals.
+                        </p>
+                    </div>
+                    <div class="space-y-2 text-xs border-t border-zinc-900/60 pt-3">
+                        <span class="font-mono text-zinc-500 uppercase block tracking-wider">The NWUS Experience:</span>
+                        <p class="italic text-zinc-300 font-light leading-relaxed">
+                            "NWUS proved that when you are surrounded by an intentional family, the hardest test sheets transform into stepping stones. Leaving campus with a degrees is wonderful, but leaving with these brothers and sisters is the real victory."
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bio Profile Card 2 -->
+            <div class="gold-border-glow p-8 rounded-2xl bg-gradient-to-br from-zinc-950 via-[#0d0d14] to-zinc-950 flex flex-col sm:flex-row gap-6 items-start">
+                <div class="w-20 h-20 rounded-xl bg-zinc-900 border border-zinc-800 flex-shrink-0 flex items-center justify-center text-3xl font-serif text-zinc-500 shadow-inner">
+                    <img src="rukkie.jpeg" width="80px" height="50px" style="border-radius: 10px;" alt="">
+                </div>
+                <div class="space-y-4 w-full">
+                    <div>
+                        <h4 class="serif-heading text-lg font-bold text-white tracking-wide">RUkkaya bello gumbi</h4>
+                        <p class="text-[11px] font-mono text-amber-400 uppercase tracking-widest mt-0.5">Faculty / Department cyber security</p>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <span class="font-mono text-zinc-500 uppercase block tracking-wider">Biography:</span>
+                        <p class="text-zinc-400 leading-relaxed font-light">
+                            The designated organizer who systematically kept assignments balanced and deadlines secured when research phases turned chaotic. Core structural anchor of the family's administrative network.
+                        </p>
+                    </div>
+                    <div class="space-y-2 text-xs border-t border-zinc-900/60 pt-3">
+                        <span class="font-mono text-zinc-500 uppercase block tracking-wider">The NWUS Experience:</span>
+                        <p class="italic text-zinc-300 font-light leading-relaxed">
+                            "The lab hours were lengthy and the requirements demanding, but our shared laughter across the campus square washed away every ounce of strain. We arrived as individual candidates; we leave as a legacy team."
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HONOR ROLL PANELS (Proud of past, confident of future) -->
+    <section class="max-w-7xl mx-auto px-6 pb-24 grid grid-cols-1 sm:grid-cols-2 gap-6 font-mono text-center">
+        <div class="glass-panel p-6 rounded-xl border border-zinc-900">
+            <span class="text-xs text-zinc-500 block">OUR APPRECIATION</span>
+            <p class="text-sm font-semibold text-white uppercase mt-1 tracking-wider">Proud Of Our Past</p>
+        </div>
+        <div class="glass-panel p-6 rounded-xl border border-zinc-900">
+            <span class="text-xs text-zinc-500 block">OUR OUTLOOK</span>
+            <p class="text-sm font-semibold text-amber-400 uppercase mt-1 tracking-wider">Confident Of Our Future</p>
+        </div>
+    </section>
+
+    <!-- PREMIUM GRADUATION SIGN-OFF FOOTER -->
+    <footer class="border-t border-zinc-900 bg-black text-center py-16 px-6 relative">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <div class="flex justify-center">
+                <img src="nwus logo.jpg" alt="NWUS Logo" class="h-12 w-12 object-contain filter brightness-90">
+            </div>
+            
+            <p class="serif-heading text-xl tracking-[0.2em] text-white font-bold">NORTHWEST UNIVERSITY SOKOTO</p>
+            <p class="text-xs font-mono text-zinc-500 uppercase tracking-widest">Go Forth and Set the World on Fire! 🔥</p>
+            
+            <div class="w-12 h-[1px] bg-amber-500/40 mx-auto my-4"></div>
+            
+            <p class="text-[11px] font-mono text-zinc-600 max-w-md mx-auto leading-relaxed">
+                © 2026 NWUS FYB Family Association. All Stories, Memories, and Bonds Eternally Registered. The Best Is Yet To Come...  <br>
+                call/whatsapp 09068622680/09121654830
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
